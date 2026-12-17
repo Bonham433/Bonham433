@@ -1,23 +1,82 @@
 <p align="center">
-  <img src="./assets/bonham-robotics.svg" width="960" alt="BONHAM433 · ROBOTICS LAB · Camera Geometry / Motion Control / Simulation">
+  <img src="./assets/bonham-robotics.svg" width="960" alt="BONHAM433 · ROBOTICS LAB · Robotics / Perception / Simulation">
 </p>
 
-我在做移动机器人，主要关注 **运动控制、相机几何和视觉定位**。最近在车上做云台与升降台控制和相机标定，也在 Gazebo 里搭赛道，验证单目定位方案。
+<p align="center">
+  <b>Robotics · Autonomous Systems · Sim2Real</b><br>
+  Building intelligent mobile robots, from perception and localization to planning, control, and deployment.
+</p>
 
-## 在做什么
+---
 
-| 方向 | 当前工作 |
+## About
+
+I am an undergraduate robotics developer focused on **mobile robotics and intelligent vehicles**. My work combines software, simulation, and real-hardware integration.
+
+I enjoy turning ideas into systems that can be built, tested, measured, and reproduced — not just demos that work once.
+
+## Current Focus
+
+| Area | What I am working on |
 | --- | --- |
-| **运动控制** | 双轴云台控制 · 升降台舵机控制 · 脉宽与抬升高度标定 |
-| **机器人视觉** | 云台相机内外参标定 · 用单目几何估算锥桶相对车体的位置 |
-| **定位与仿真** | 用 ROS 2 和 Gazebo 搭建赛道 · 探索单目 VIO 与地图匹配 |
+| **Autonomous navigation** | Online mapping, localization, path planning, and motion control for mobile robots |
+| **Robot perception** | Monocular vision, camera geometry, BEV representations, and cone-level state estimation |
+| **Simulation & Sim2Real** | Building reproducible Gazebo environments and studying the transfer from simulation to physical robots |
+| **Edge deployment** | ROS 2 integration, embedded Linux, model optimization, and hardware bring-up |
 
-## 开源项目
+## Selected Projects
+
+### OriginDrive — Simulation & Sim2Real
+<sub>Private research project · In active development</sub>
+
+A simulation and experimentation environment for intelligent-vehicle research, built around **ROS 2 Humble** and **Gazebo Harmonic**.
+
+- OriginCar Pro vehicle model with monocular camera and IMU interfaces
+- Configurable cone scenes and ground-truth state publishing
+- Camera calibration configuration shared across simulation workflows
+- A foundation for perception, localization, mapping, and planning experiments
+
+### OriginDrive-Judge — Robotics Assessment Platform
+<sub>Private engineering project · 2027 competition assessment</sub>
+
+A closed-source assessment platform for evaluating autonomous driving and navigation tasks.
+
+- Unity-based examination environment with ROS 2 submission workflow
+- Online mapping, autonomous navigation, and path-tracking tasks
+- Examiner-side scoring, ranking, replay, and result export
+- Separate examiner and student workflows
 
 ### [Gazebo World Builder](https://github.com/Bonham433/gazebo-world-builder)
+<sub>Public · Agent Skill · MIT License</sub>
 
-用来搭建 Gazebo 仿真环境的 Agent Skill，覆盖 SDF 场景、URDF 模型、传感器配置和 ROS 2 launch 集成。
+An AI Agent Skill for creating runnable Gazebo simulation environments, covering environment checks, SDF worlds, URDF models, sensor configuration, and ROS 2 launch integration.
+
+### AprilTag-Guided Car Docking
+<sub>Embedded robotics · RDK X3 port</sub>
+
+A robot docking project involving AprilTag-based visual guidance, camera calibration, pan-tilt and lifting mechanisms, and embedded-platform migration.
+
+## Technical Interests
 
 <p align="center">
-  <code>ROS 2</code> &nbsp; <code>Gazebo</code> &nbsp; <code>OpenCV</code> &nbsp; <code>Python</code> &nbsp; <code>Jetson Nano</code> &nbsp; <code>STM32</code>
+  <code>C++</code> &nbsp;
+  <code>Python</code> &nbsp;
+  <code>ROS 2</code> &nbsp;
+  <code>Gazebo</code> &nbsp;
+  <code>OpenCV</code> &nbsp;
+  <code>Unity</code> &nbsp;
+  <code>Linux</code> &nbsp;
+  <code>Git</code>
+</p>
+
+## Engineering Philosophy
+
+- **Measure before claiming** — validate systems with experiments and reproducible results.
+- **Build the whole loop** — connect algorithms to middleware, simulation, and real hardware.
+- **Keep learning fundamentals** — understand the principles behind the tools, not only how to use them.
+
+---
+
+<p align="center">
+  <i>Learning by building. Improving by testing.</i>
 </p>
